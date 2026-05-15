@@ -1,0 +1,72 @@
+# 🏋️‍♂️ Fitness Takip ve Antrenman Yönetim Sistemi
+
+![Python](https://img.shields.io/badge/Python-3.8+-blue?logo=python&logoColor=white) ![GUI](https://img.shields.io/badge/GUI-CustomTkinter-darkgreen) ![Database](https://img.shields.io/badge/Database-JSON-lightgrey) ![Architecture](https://img.shields.io/badge/Architecture-MVC_Tabanlı-orange)
+
+Fitness Takip Sistemi, Python ve CustomTkinter kullanılarak geliştirilmiş, kullanıcı dostu bir kişisel sağlık, beslenme ve antrenman asistanıdır. Nesne Tabanlı Programlama (OOP) prensipleriyle modüler olarak tasarlanan bu proje, koyu tema (dark mode) arayüzü ve oyunlaştırılmış (gamification) ilerleme sistemiyle günlük sağlık takibini profesyonel bir deneyime dönüştürür.
+
+---
+
+## 📸 Uygulama İçi Görseller ve Modüller
+
+### 1. Kapsamlı Dashboard ve Günlük Özet
+> Kullanıcının BMI, BMR, Günlük Kalori ve Hedef Kalori verilerinin anlık takip edildiği ana gösterge paneli.
+![Dashboard Ekranı](assets/dashboard.png)
+
+### 2. Akıllı Hedef Belirleme ve Makro Önerisi
+> "Kilo Verme, Kas Kazanma, Formda Kalma" gibi hedeflere göre algoritmanın günlük alınması gereken kaloriyi ve makro değerlerini (Protein, Karbonhidrat, Yağ) matematiksel olarak hesapladığı sistem.
+![Hedef Ekranı](assets/hedef.png)
+
+### 3. Haftalık Antrenman Planlama (Programlar)
+> Üst-Alt Split veya Full Body gibi haftalık antrenman rutinlerinin gün gün oluşturulup yönetilebildiği planlama ekranı.
+![Program Ekranı](assets/program.png)
+
+### 4. Beslenme, Makro ve Su Takibi
+> Öğün bazlı (Kahvaltı, Öğle, Akşam) yiyecek girişlerinin yapıldığı ve su tüketiminin entegre olarak izlendiği panel.
+![Beslenme Ekranı](assets/beslenme.png)
+
+### 5. Performans Analizi ve Raporlar
+> Günlük ve haftalık bazda yakılan kalorilerin, alınan makroların ve tamamlanan antrenmanların özetlendiği detaylı rapor ekranı.
+![Rapor Ekranı](assets/rapor.png)
+
+### 6. Oyunlaştırma: Rozetler ve Seviye Sistemi
+> Kullanıcının motivasyonunu artırmak için tasarlanmış XP (Deneyim Puanı), Seviye ve "İlk Adım, Tutkulu, Dedikasyon" gibi kazanılabilir rozetlerin sergilendiği koleksiyon paneli.
+![Rozet Ekranı](assets/rozet.png)
+
+### 7. Kilo, Ölçü Takibi ve Hatırlatmalar
+> Geçmişe dönük kilo ve vücut ölçülerinin kaydedildiği panel ile antrenman/su içme gibi günlük alışkanlıklar için kurulan akıllı hatırlatıcılar.
+![Ölçüm Ekranı](assets/olcum.png)
+![Hatırlatma Ekranı](assets/hatirlatma.png)
+
+### 8. Detaylı Kullanıcı Profili
+> Sisteme kayıtlı fiziksel verilerin (Boy, Kilo, Yaş, Aktivite Seviyesi) görüntülendiği ve genel istatistiklerin yer aldığı profil ekranı.
+![Profil Ekranı](assets/profil.png)
+
+---
+
+## 🧠 Sistem Mimarisi ve OOP Yaklaşımı
+
+Proje, kodun okunabilirliğini ve yönetilebilirliğini artırmak için katmanlı bir mimari (MVC benzeri) kullanılarak tasarlanmıştır.
+
+* **Modeller (`/modeller`):** Sporcu, Antrenman, Beslenme, Hedef ve Öğün gibi uygulamanın temel yapı taşları kendi içlerinde kapsüllenmiş (Encapsulation) sınıflar olarak tanımlanmıştır.
+* **Servisler (`/servisler`):** Analiz, Öneri motoru, Gamification (Oyunlaştırma) ve Veri Yöneticisi gibi arka plan işlemleri ayrı modüllerde yönetilir.
+* **Arayüz (`/arayuz_gui`):** Kullanıcı etkileşimleri ve ekran geçişleri CustomTkinter bileşenleriyle dinamik olarak işlenir.
+* **Veri Depolama (`data.json`):** Tüm kullanıcı verileri ve geçmiş kayıtlar, taşınabilirliği artırmak amacıyla JSON formatında güvenle saklanır.
+
+---
+
+## 🚀 Öne Çıkan Özellikler
+
+* **Akıllı Hedefleme & Kalori Motoru:** Vücut ölçülerine göre Bazal Metabolizma Hızı (BMR) hesaplayıp, amaca uygun kalori hedefini otomatik belirler.
+* **Oyunlaştırma (Gamification):** Streak (seri) sistemi, XP kazanımı ve kilitli rozetlerle kullanıcıyı uygulamada tutar.
+* **Haftalık Planlayıcı:** Günlere özel egzersizlerin atandığı gelişmiş antrenman programı oluşturucu.
+* **Otomatik Makro Hesaplama:** Makro besin değerlerinden kalori çıkarma ve hedef karşılaştırması.
+
+---
+
+## ⚙️ Kurulum ve Çalıştırma
+
+Projeyi bilgisayarınızda çalıştırmak için aşağıdaki adımları izleyin:
+
+1. Gerekli arayüz kütüphanesini yükleyin:
+   ```bash
+   pip install customtkinter

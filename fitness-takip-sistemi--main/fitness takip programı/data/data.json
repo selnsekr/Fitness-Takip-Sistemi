@@ -1,0 +1,301 @@
+{
+  "sporcular": {
+    "selens": {
+      "kullanici_adi": "selens",
+      "ad": "Selen Şeker",
+      "yas": 20,
+      "cinsiyet": "kadin",
+      "boy_cm": 163.0,
+      "kilo_kg": 48.0,
+      "aktivite_seviyesi": "hafif",
+      "kayit_tarihi": "2026-05-04T18:03:34",
+      "antrenmanlar": [
+        {
+          "tarih": "2026-05-04",
+          "notlar": "Antrenman",
+          "kayitlar": [
+            {
+              "egzersiz": {
+                "ad": "Bench Press",
+                "kategori": "kuvvet",
+                "hedef_kas": "gogus",
+                "aciklama": "Düz bench üzerinde göğüs egzersizi.",
+                "met": 6.0
+              },
+              "setler": [
+                {
+                  "tekrar": 12,
+                  "agirlik": 50.0,
+                  "dinlenme_sn": 60
+                },
+                {
+                  "tekrar": 10,
+                  "agirlik": 55.0,
+                  "dinlenme_sn": 60
+                },
+                {
+                  "tekrar": 8,
+                  "agirlik": 60.0,
+                  "dinlenme_sn": 60
+                }
+              ],
+              "sure_dakika": 10
+            },
+            {
+              "egzersiz": {
+                "ad": "Bicep Curl",
+                "kategori": "kuvvet",
+                "hedef_kas": "kol",
+                "aciklama": "Dumbbell ile kol bükme.",
+                "met": 4.5
+              },
+              "setler": [
+                {
+                  "tekrar": 12,
+                  "agirlik": 20.0,
+                  "dinlenme_sn": 60
+                },
+                {
+                  "tekrar": 10,
+                  "agirlik": 25.0,
+                  "dinlenme_sn": 60
+                },
+                {
+                  "tekrar": 8,
+                  "agirlik": 30.0,
+                  "dinlenme_sn": 60
+                }
+              ],
+              "sure_dakika": 20
+            }
+          ]
+        }
+      ],
+      "beslenmeler": [
+        {
+          "tarih": "2026-05-04",
+          "ogunler": [
+            {
+              "ad": "kahvalti",
+              "yiyecekler": [
+                {
+                  "ad": "tavuk göğsü",
+                  "miktar_g": 100.0,
+                  "protein": 15.0,
+                  "karbonhidrat": 0.5,
+                  "yag": 0.0,
+                  "kalori": 62.0
+                }
+              ]
+            }
+          ],
+          "su_litre": 2.0
+        }
+      ],
+      "programlar": [
+        {
+          "ad": "üst - alt - kardiyo",
+          "aciklama": "haftada 3 gün 2 gün off",
+          "gunler": {
+            "pazartesi": [],
+            "sali": [],
+            "carsamba": [],
+            "persembe": [],
+            "cuma": [],
+            "cumartesi": [],
+            "pazar": []
+          }
+        }
+      ],
+      "hatirlatmalar": [
+        {
+          "mesaj": "Antrenman Zamanı",
+          "saat": "18:00",
+          "tip": "antrenman",
+          "aktif": true,
+          "gunler": [
+            "hergun"
+          ]
+        }
+      ],
+      "takip": {
+        "kayitlar": [
+          {
+            "tarih": "2026-05-04",
+            "kilo": 48.0,
+            "bel": null,
+            "gogus": null,
+            "kalca": null,
+            "kol": null,
+            "bacak": null
+          },
+          {
+            "tarih": "2026-05-04",
+            "kilo": 48.0,
+            "bel": 87.0,
+            "gogus": 87.0,
+            "kalca": 85.0,
+            "kol": 28.0,
+            "bacak": 50.0
+          }
+        ]
+      },
+      "hedef": {
+        "tip": "kas_kazanma",
+        "baslangic_kilo": 48.0,
+        "hedef_kilo": 53.0,
+        "sure_hafta": 4,
+        "olusturma_tarihi": "2026-05-04"
+      },
+      "xp": 115,
+      "seviye": 1,
+      "rozetler": [
+        "ilk_antrenman",
+        "ilk_hedef"
+      ],
+      "streak": 1,
+      "son_aktivite_tarihi": "2026-05-04"
+    },
+    "Sarı Beyto": {
+      "kullanici_adi": "Sarı Beyto",
+      "ad": "Beytullah ÖZEN",
+      "yas": 21,
+      "cinsiyet": "erkek",
+      "boy_cm": 174.0,
+      "kilo_kg": 67.0,
+      "aktivite_seviyesi": "yuksek",
+      "kayit_tarihi": "2026-05-04T18:14:37",
+      "antrenmanlar": [
+        {
+          "tarih": "2026-05-04",
+          "notlar": "üst vücut",
+          "kayitlar": [
+            {
+              "egzersiz": {
+                "ad": "Incline Dumbbell Press",
+                "kategori": "kuvvet",
+                "hedef_kas": "gogus",
+                "aciklama": "Üst göğse odaklanan dumbbell hareketi.",
+                "met": 6.0
+              },
+              "setler": [
+                {
+                  "tekrar": 12,
+                  "agirlik": 75.0,
+                  "dinlenme_sn": 60
+                },
+                {
+                  "tekrar": 10,
+                  "agirlik": 80.0,
+                  "dinlenme_sn": 60
+                },
+                {
+                  "tekrar": 8,
+                  "agirlik": 85.0,
+                  "dinlenme_sn": 60
+                }
+              ],
+              "sure_dakika": 20
+            },
+            {
+              "egzersiz": {
+                "ad": "Yoga",
+                "kategori": "esneklik",
+                "hedef_kas": "tum_vucut",
+                "aciklama": "Genel yoga akışı.",
+                "met": 3.0
+              },
+              "setler": [
+                {
+                  "tekrar": 1,
+                  "agirlik": 0.0,
+                  "dinlenme_sn": 60
+                }
+              ],
+              "sure_dakika": 10
+            }
+          ]
+        }
+      ],
+      "beslenmeler": [
+        {
+          "tarih": "2026-05-04",
+          "ogunler": [
+            {
+              "ad": "aksam",
+              "yiyecekler": [
+                {
+                  "ad": "biftek",
+                  "miktar_g": 500.0,
+                  "protein": 60.0,
+                  "karbonhidrat": 50.0,
+                  "yag": 20.0,
+                  "kalori": 620.0
+                }
+              ]
+            }
+          ],
+          "su_litre": 1.5
+        }
+      ],
+      "programlar": [
+        {
+          "ad": "üst - alt - split",
+          "aciklama": "haftada 5 gün",
+          "gunler": {
+            "pazartesi": [
+              "Bench Press"
+            ],
+            "sali": [
+              "Pull-Up"
+            ],
+            "carsamba": [],
+            "persembe": [],
+            "cuma": [],
+            "cumartesi": [],
+            "pazar": []
+          }
+        }
+      ],
+      "hatirlatmalar": [
+        {
+          "mesaj": "Su iç",
+          "saat": "18:00",
+          "tip": "su",
+          "aktif": true,
+          "gunler": [
+            "hergun"
+          ]
+        }
+      ],
+      "takip": {
+        "kayitlar": [
+          {
+            "tarih": "2026-05-04",
+            "kilo": 67.0,
+            "bel": null,
+            "gogus": null,
+            "kalca": null,
+            "kol": null,
+            "bacak": null
+          }
+        ]
+      },
+      "hedef": {
+        "tip": "kas_kazanma",
+        "baslangic_kilo": 67.0,
+        "hedef_kilo": 75.0,
+        "sure_hafta": 8,
+        "olusturma_tarihi": "2026-05-04"
+      },
+      "xp": 100,
+      "seviye": 1,
+      "rozetler": [
+        "ilk_antrenman",
+        "ilk_hedef"
+      ],
+      "streak": 1,
+      "son_aktivite_tarihi": "2026-05-04"
+    }
+  }
+}
